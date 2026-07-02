@@ -1,0 +1,11 @@
+# ── Backend (Python / Jupyter) ──
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# ── Ignore Local Database (Optional but recommended) ──
+# This prevents uploading massive scraped JSON files every time you push
+backend/data/holdings.json
